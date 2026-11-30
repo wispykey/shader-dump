@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dmb5rmmkb65l"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sitk5"]
+subdivide_width = 1
+subdivide_depth = 1
+
+[node name="WarpedClock" type="MeshInstance3D" unique_id=1445301053]
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_sitk5")

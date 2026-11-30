@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://da26t8ooqau4i"]
+
+[ext_resource type="Texture2D" uid="uid://scvvf58kijdd" path="res://Objects/Ludi_Inspired_Time_Circle.png" id="1_62lbr"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_62lbr")
+billboard_mode = 2
+billboard_keep_scale = true

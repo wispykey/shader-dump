@@ -16,6 +16,8 @@ void vertex() {
 	
 	// Incline
 	VERTEX.x += -UV.y * 20.;
+	
+	
 }
 
 void fragment() {
