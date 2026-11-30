@@ -8,8 +8,12 @@ extends CharacterBody3D
 @onready var anim_player := $AnimationPlayer
 @onready var magic_circle: MagicCircle = $MagicCircle
 
-@export var skill_distance: float = 8.
+@export var base_cast_distance: float = 8.
 @export var skill_loadout: Array[PackedScene] = []
+
+@export var min_skill_distance_from_wall = 2.0
+
+@onready var raycast := %RayCast
 
 enum AnimationNames {
 	IDLE = 0,
@@ -46,6 +50,8 @@ func update_animation_tree():
 
 func _ready() -> void:
 	$HackyAnimTimer.timeout.connect(set_next_anim_enum.bind(AnimationNames.RUN_FORWARDS))
+	
+	raycast.target_position.z = base_cast_distance * 2.0
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("hotbar_1_skill_1"):
@@ -61,7 +67,9 @@ func _process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("interact"):
 		GameEvents.interact.emit()
-		
+	
+
+	
 
 
 
@@ -107,24 +115,14 @@ func use_skill(skill_index: int):
 		print("Skill index out of range")
 		return
 	
-	var skill_inst = skill_loadout[skill_index].instantiate()
-	var spring_rotation = $SpringArmPivot.rotation.y + PI/2
-	var distance = Vector3(cos(spring_rotation), 0, -sin(spring_rotation)) * skill_distance
-	owner.add_child(skill_inst) if owner else add_child(skill_inst)
-	skill_inst.global_position = global_position + distance
-	
-	# Always faces player at spawn time
-	skill_inst.rotation.y = $SpringArmPivot.rotation.y
-
-	curr_anim_enum = AnimationNames.RUN_FORWARDS_CASTING
-	$HackyAnimTimer.start()
+	# Quick solution to have lightning at a different distance
+	var base_cast_distance_of_skill = base_cast_distance
 	
 	# Eventually make this a lookup with other per-skill info
 	match skill_index:
 		0:
 			magic_circle.play_cast_finish(Color(1.0, 0.884, 0.42, 1.0))
-			skill_inst.global_position += 2.0 * distance
-			global_position += distance * 3.0
+			base_cast_distance_of_skill *= 2.0
 		1:
 			magic_circle.play_cast_finish(Color.POWDER_BLUE)
 		2: 
@@ -136,4 +134,35 @@ func use_skill(skill_index: int):
 			magic_circle.play_cast_finish(Color.SKY_BLUE)
 		_:
 			magic_circle.play_cast_finish()
+	
+	var skill_inst = skill_loadout[skill_index].instantiate()
+	var spring_rotation = $SpringArmPivot.rotation.y + PI/2
+	var cast_distance = Vector3(cos(spring_rotation), 0, -sin(spring_rotation)) * base_cast_distance_of_skill
+	owner.add_child(skill_inst) if owner else add_child(skill_inst)
+
+
+	if raycast.is_colliding():
+		var other = raycast.get_collision_point()
+		var distance_to_other = global_position.distance_to(other)
+		
+		if distance_to_other < base_cast_distance_of_skill:		
+			var direction_to_other = global_position.direction_to(other)
+			cast_distance = Vector3(cos(spring_rotation), 0, -sin(spring_rotation)) * distance_to_other
+			cast_distance -= direction_to_other * min_skill_distance_from_wall
+		
+	skill_inst.global_position = global_position + cast_distance
+	
+	# Prevent lightning from teleporting player below a fixed y=0 ground level
+	# when used close to a wall
+	skill_inst.global_position.y = max(0., skill_inst.global_position.y)
+	
+	# Always faces player at spawn time
+	skill_inst.rotation.y = $SpringArmPivot.rotation.y
+
+	curr_anim_enum = AnimationNames.RUN_FORWARDS_CASTING
+	$HackyAnimTimer.start()
+	
+	# Lightning teleport
+	if skill_index == 0:
+		global_position = skill_inst.global_position
 			

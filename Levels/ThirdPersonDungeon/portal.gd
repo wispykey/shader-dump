@@ -17,14 +17,14 @@ func _on_body_detected(body: Node3D):
 	
 	can_interact = true
 	GameEvents.portal_nearby.emit()
-	print("HI")
+
 
 func _on_body_exited(body: Node3D):
 	if !enabled: return
 	
 	can_interact = false
 	GameEvents.portal_no_longer_nearby.emit()
-	print("BYE")
+
 
 func _on_interact():
 	if !enabled or !can_interact: return

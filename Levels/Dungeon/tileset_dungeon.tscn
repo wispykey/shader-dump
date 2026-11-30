@@ -3,3 +3,19 @@
 [ext_resource type="PackedScene" uid="uid://jx53ebw77ath" path="res://Levels/Dungeon/tileset_dungeon.glb" id="1_jn1sy"]
 
 [node name="tileset_dungeon" unique_id=1453740380 instance=ExtResource("1_jn1sy")]
+
+[node name="StaticBody3D" parent="wall" parent_id_path=PackedInt32Array(687124793) index="0" unique_id=912281301]
+collision_layer = 16
+collision_mask = 0
+
+[node name="StaticBody3D" parent="corner-in" parent_id_path=PackedInt32Array(562648681) index="0" unique_id=861934922]
+collision_layer = 16
+collision_mask = 0
+
+[node name="StaticBody3D" parent="floor" parent_id_path=PackedInt32Array(321034147) index="0" unique_id=632362690]
+collision_layer = 16
+collision_mask = 0
+
+[node name="StaticBody3D" parent="corner-out" parent_id_path=PackedInt32Array(309845862) index="0" unique_id=1801251866]
+collision_layer = 16
+collision_mask = 0
