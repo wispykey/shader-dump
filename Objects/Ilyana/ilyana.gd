@@ -31,7 +31,6 @@ var blend_speed: float = 10.
 var curr_anim_enum = AnimationNames.IDLE
 
 
-
 func handle_animations(delta: float):
 	for anim in anim_vals.keys():
 		if anim == curr_anim_enum:
@@ -111,6 +110,11 @@ func handle_footsteps():
 
 	
 func use_skill(skill_index: int):
+	if not $SkillTimer.is_stopped():
+		return
+
+	$SkillTimer.start()
+	
 	if skill_index >= len(skill_loadout):
 		print("Skill index out of range")
 		return
