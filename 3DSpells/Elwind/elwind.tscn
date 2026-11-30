@@ -66,3 +66,8 @@ transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50
 
 [node name="WindTwist3" parent="Twists" unique_id=605284909 instance=ExtResource("4_2q61c")]
 transform = Transform3D(-0.4999999, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, -0.4999999, 0, 0, 0.2721655)
+
+[node name="FmodEventEmitter3D" type="FmodEventEmitter3D" parent="." unique_id=16183293]
+event_name = "event:/Elwind"
+event_guid = "{1e08c59a-a96d-40a5-a67e-b820f4191e81}"
+autoplay = true

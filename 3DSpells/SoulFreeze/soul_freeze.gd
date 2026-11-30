@@ -5,12 +5,15 @@ extends Node3D
 
 func _ready():
 	var mat: StandardMaterial3D = $"LargeShard/LargeShard-rigid".material_override
-	$AnimationPlayer.animation_finished.connect(_on_animation_finished)
-	SFX.play_soulfreeze()
+	
+	# DOC: Weird bug where the end of SoulFreeze triggered a second 'Autoplay'
+	# from FmodEventEmitter3D
+	
+	# So now, queue_free is done slightly earlier than the actual anim finish
+	# in an AnimationPlayer track
+	
+	#$AnimationPlayer.animation_finished.connect(_on_animation_finished)
 
-
-func _on_animation_finished(anim_name: String):
-	queue_free()
 
 func spawn_cold_pulse_wave():
 	var particles_inst = cold_pulse_wave.instantiate()

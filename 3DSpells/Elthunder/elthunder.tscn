@@ -454,7 +454,7 @@ material_override = ExtResource("6_3gkno")
 mesh = SubResource("BoxMesh_gkn5c")
 
 [node name="BoltHead" type="MeshInstance3D" parent="." unique_id=571388094]
-transform = Transform3D(-1.6675103, -0.5488672, -0.40157393, 0.13197252, -6.7796144, 0.045045163, -0.40388796, 0.05080369, 1.6726753, 0.38, 2.341, 0.003)
+transform = Transform3D(-1.6675103, -0.5488672, -0.40157396, 0.13197252, -6.7796144, 0.045045167, -0.403888, 0.050803702, 1.6726753, 0.38, 2.341, 0.003)
 visible = false
 material_override = ExtResource("7_hb44f")
 cast_shadow = 0
@@ -471,3 +471,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.471086, 0)
 visible = false
 omni_range = 20.0
 omni_attenuation = 3.0
+
+[node name="FmodEventEmitter3D" type="FmodEventEmitter3D" parent="." unique_id=12228095]
+event_name = "event:/Elthunder"
+event_guid = "{63bf15da-b536-4957-bfd1-0ffa8c6f84d7}"
+autoplay = true
