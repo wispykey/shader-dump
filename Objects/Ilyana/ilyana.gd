@@ -94,39 +94,18 @@ func _physics_process(delta: float) -> void:
 func set_next_anim_enum(anim_enum: AnimationNames):
 	curr_anim_enum = anim_enum
 
-func handle_left_footstep():
+func handle_footsteps():
 	# Blending causes 'running' to be active even during 'idle'
 	# So we need to manually mute footsteps, currently
 	if anim_vals[AnimationNames.IDLE] > 0.5:
 		return
-	SFX.play_left_footstep()
-	
-func handle_right_footstep():
-	if anim_vals[AnimationNames.IDLE] > 0.5:
-		return
-	SFX.play_right_footstep()
+	$Footsteps.play()
+
 	
 func use_skill(skill_index: int):
 	if skill_index >= len(skill_loadout):
 		print("Skill index out of range")
 		return
-
-	# Eventually make this a lookup with other per-skill info
-	match skill_index:
-		0:
-			magic_circle.play_cast_finish(Color(1.0, 0.884, 0.42, 1.0))
-		1:
-			magic_circle.play_cast_finish(Color.POWDER_BLUE)
-		2: 
-			magic_circle.play_cast_finish(Color.PALE_GREEN)		
-			# Should rotation be random?
-		3:
-			magic_circle.play_cast_finish(Color.BURLYWOOD)
-		4:
-			magic_circle.play_cast_finish(Color.SKY_BLUE)
-		_:
-			magic_circle.play_cast_finish()
-			
 	
 	var skill_inst = skill_loadout[skill_index].instantiate()
 	var spring_rotation = $SpringArmPivot.rotation.y + PI/2
@@ -139,3 +118,23 @@ func use_skill(skill_index: int):
 
 	curr_anim_enum = AnimationNames.RUN_FORWARDS_CASTING
 	$HackyAnimTimer.start()
+	
+	# Eventually make this a lookup with other per-skill info
+	match skill_index:
+		0:
+			magic_circle.play_cast_finish(Color(1.0, 0.884, 0.42, 1.0))
+			skill_inst.global_position += 2.0 * distance
+			global_position += distance * 3.0
+		1:
+			magic_circle.play_cast_finish(Color.POWDER_BLUE)
+		2: 
+			magic_circle.play_cast_finish(Color.PALE_GREEN)		
+			# Should rotation be random?
+		3:
+			magic_circle.play_cast_finish(Color.BURLYWOOD)
+			
+		4:
+			magic_circle.play_cast_finish(Color.SKY_BLUE)
+		_:
+			magic_circle.play_cast_finish()
+			

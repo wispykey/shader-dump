@@ -9,6 +9,9 @@ func _ready() -> void:
 	$DetectionZone.body_exited.connect(_on_body_exited)
 	GameEvents.interact.connect(_on_interact)
 
+	
+
+
 func _on_body_detected(body: Node3D):
 	if !enabled: return
 	
@@ -24,6 +27,6 @@ func _on_body_exited(body: Node3D):
 	print("BYE")
 
 func _on_interact():
-	if !enabled: return
+	if !enabled or !can_interact: return
 	
 	get_tree().change_scene_to_packed(destination_scene)

@@ -38,3 +38,8 @@ monitorable = false
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionZone" unique_id=926881328]
 transform = Transform3D(1, 0, 0, 0, 0.9999933, 5.471179e-13, 0, -5.471179e-13, 0.9999933, 1.335144e-05, 0.043590575, 0.45044273)
 shape = SubResource("BoxShape3D_eys8e")
+
+[node name="FmodEventEmitter3D" type="FmodEventEmitter3D" parent="." unique_id=1043958480]
+event_name = "event:/Portal"
+event_guid = "{f77c3b8a-6380-477d-b766-54d596f29253}"
+autoplay = true

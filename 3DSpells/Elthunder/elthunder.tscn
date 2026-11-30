@@ -454,7 +454,7 @@ material_override = ExtResource("6_3gkno")
 mesh = SubResource("BoxMesh_gkn5c")
 
 [node name="BoltHead" type="MeshInstance3D" parent="." unique_id=571388094]
-transform = Transform3D(-1.6675103, -0.5488672, -0.4015739, 0.13197252, -6.7796144, 0.04504516, -0.40388793, 0.05080369, 1.6726753, 0.38, 2.341, 0.003)
+transform = Transform3D(-1.6675103, -0.5488672, -0.40157393, 0.13197252, -6.7796144, 0.045045163, -0.40388796, 0.05080369, 1.6726753, 0.38, 2.341, 0.003)
 visible = false
 material_override = ExtResource("7_hb44f")
 cast_shadow = 0

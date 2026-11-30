@@ -6,6 +6,8 @@ extends Node3D
 
 @onready var spring_arm := $SpringArm3D
 
+const MIN_CAMERA_DIST = 5
+const MAX_CAMERA_DIST = 7
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -24,6 +26,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		spring_arm.spring_length -= 1
 	if event.is_action_pressed("wheel_down"):
 		spring_arm.spring_length += 1
+		
+	spring_arm.spring_length = clamp(spring_arm.spring_length, MIN_CAMERA_DIST, MAX_CAMERA_DIST)
 
 	if event.is_action_pressed("toggle_mouse_capture"):
 		if in_mouse_capture_mode:

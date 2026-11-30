@@ -78,3 +78,9 @@ offset_top = 376.0
 offset_right = 710.0
 offset_bottom = 431.0
 text = "[F] TELEPORT"
+
+[node name="BGM" type="FmodEventEmitter3D" parent="." unique_id=1719199739]
+event_name = "event:/BGM"
+event_guid = "{1e6b92a2-d88c-4e78-9005-2c4fc966980f}"
+autoplay = true
+volume = 0.2
