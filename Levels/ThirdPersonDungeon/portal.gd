@@ -29,4 +29,4 @@ func _on_body_exited(body: Node3D):
 func _on_interact():
 	if !enabled or !can_interact: return
 	
-	get_tree().change_scene_to_packed(destination_scene)
+	GameEvents.portal_interacted.emit(destination_scene)

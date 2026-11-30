@@ -32,7 +32,7 @@ uniform float scanline_speed : hint_range(-2.0, 2.0) = 0.25;
 uniform float flicker_strength : hint_range(0.0, 0.5) = 0.05;
 
 
-uniform float y_cutoff_threshold: hint_range(0.0, 3.0) = 0.0;
+uniform float y_cutoff_threshold: hint_range(0.0, 3.0) = 3.0;
 
 varying vec3 v_normal_view;
 varying vec3 v_to_camera;
@@ -70,5 +70,6 @@ void fragment() {
 	} else {
 		ALPHA = 0.0;
 	}
+	
 	
 }

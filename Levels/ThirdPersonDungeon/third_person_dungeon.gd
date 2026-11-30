@@ -9,3 +9,7 @@ func _on_portal_nearby():
 
 func _on_portal_no_longer_nearby():
 	$Interact.visible = false
+
+
+
+	

@@ -15,6 +15,8 @@ extends CharacterBody3D
 
 @onready var raycast := %RayCast
 
+@onready var model = $GeneralSkeleton/Model
+
 enum AnimationNames {
 	IDLE = 0,
 	RUN_FORWARDS = 1,
@@ -51,8 +53,15 @@ func _ready() -> void:
 	$HackyAnimTimer.timeout.connect(set_next_anim_enum.bind(AnimationNames.RUN_FORWARDS))
 	
 	raycast.target_position.z = base_cast_distance * 2.0
+	
+	play_load_in_animation()
+	GameEvents.portal_interacted.connect(_on_portal_interacted)
 
 func _process(delta: float) -> void:
+	
+	if GameEvents.in_transition:
+		return
+		
 	if Input.is_action_just_pressed("hotbar_1_skill_1"):
 		use_skill(0)
 	elif Input.is_action_just_pressed("hotbar_1_skill_2"):
@@ -68,11 +77,12 @@ func _process(delta: float) -> void:
 		GameEvents.interact.emit()
 	
 
-	
-
-
 
 func _physics_process(delta: float) -> void:
+	
+	if GameEvents.in_transition:
+		return
+	
 	var input_dir := Input.get_vector(&"move_left", &"move_right", &"move_forward", &"move_backward")
 	var direction := Vector3(input_dir.x, 0, input_dir.y).normalized()
 	
@@ -169,4 +179,39 @@ func use_skill(skill_index: int):
 	# Lightning teleport
 	if skill_index == 0:
 		global_position = skill_inst.global_position
-			
+
+
+func play_load_in_animation():
+	GameEvents.in_transition = true
+	
+	var tween = create_tween()
+	
+	model.material_override = preload("res://Objects/Ilyana/hologram_shader_material.tres")
+	model.material_override.set_shader_parameter("y_cutoff_threshold", 3.0)
+	
+	tween.tween_property(model.material_override, 'shader_parameter/y_cutoff_threshold', 0.0, 2.0)
+
+	tween.tween_callback(_complete_load_in_animation)
+	
+
+	
+	
+func _complete_load_in_animation():
+	model.material_override = null
+	GameEvents.in_transition = false
+
+
+func _on_portal_interacted(destination: PackedScene):
+	play_load_out_animation(destination)
+
+func play_load_out_animation(destination: PackedScene):
+	GameEvents.in_transition = true
+	
+	var tween = create_tween()
+	
+	model.material_override = preload("res://Objects/Ilyana/hologram_shader_material.tres")
+	model.material_override.set_shader_parameter("y_cutoff_threshold", 0.0)
+	
+	tween.tween_property(model.material_override, 'shader_parameter/y_cutoff_threshold', 3.0, 2.0)
+
+	tween.tween_callback(get_tree().change_scene_to_packed.bind(destination))

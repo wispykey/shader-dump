@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dtvqokac2ic37"]
+
+[ext_resource type="Shader" uid="uid://dmubxwfd2rl4t" path="res://Objects/Ilyana/hologram.gdshader" id="1_okckw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_okckw")
+shader_parameter/glow_color = Color(0.35, 0.95, 0.92, 1)
+shader_parameter/fresnel_power = 1.2
+shader_parameter/base_alpha = 0.2
+shader_parameter/rim_strength = 2.0
+shader_parameter/edge_strength = 1.4
+shader_parameter/edge_start = 0.55
+shader_parameter/scanline_count = 160.0
+shader_parameter/scanline_strength = 0.22
+shader_parameter/scanline_speed = 0.25
+shader_parameter/flicker_strength = 0.05
+shader_parameter/y_cutoff_threshold = 3.0
