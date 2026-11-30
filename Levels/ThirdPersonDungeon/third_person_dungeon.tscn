@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://co871j66krf2w" path="res://Objects/Ilyana/ilyana.tscn" id="3_wdeua"]
 [ext_resource type="PackedScene" uid="uid://b6g5wrmswfrqd" path="res://Levels/ThirdPersonDungeon/portal.tscn" id="4_aj21a"]
 [ext_resource type="PackedScene" uid="uid://dc14vwfqf3jno" path="res://Levels/Campfire/campfire.tscn" id="6_ifk4h"]
+[ext_resource type="Shader" uid="uid://c1y13tsg3hobe" path="res://Levels/ThirdPersonDungeon/portal.gdshader" id="6_tjr18"]
 
 [sub_resource type="Environment" id="Environment_hbn5l"]
 ambient_light_color = Color(1, 0.92941177, 0.8117647, 1)
@@ -15,6 +16,22 @@ fog_enabled = true
 fog_light_color = Color(0.20871013, 0.20871016, 0.20871013, 1)
 fog_light_energy = 0.02
 fog_sky_affect = 0.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wvtus"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_rj6ui"]
+noise = SubResource("FastNoiseLite_wvtus")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vnu0j"]
+render_priority = 0
+shader = ExtResource("6_tjr18")
+shader_parameter/size = 0.5
+shader_parameter/size_inner = 0.2
+shader_parameter/noise = SubResource("NoiseTexture2D_rj6ui")
+shader_parameter/portalFrameColor = Color(0.53591186, 0.2020531, 0.007982629, 1)
+shader_parameter/portalHighlightColor = Color(0, 0.98130625, 0, 1)
+shader_parameter/inner = Color(0, 0, 0, 1)
 
 [node name="ThirdPersonDungeon" type="Node3D" unique_id=1885469918]
 script = ExtResource("1_3e7yn")
@@ -118,10 +135,6 @@ transform = Transform3D(0.47631782, 0, -0.36485794, 0, 0.59999996, 0, 0.36485794
 transform = Transform3D(0.47631782, 0, -0.36485794, 0, 0.59999996, 0, 0.36485794, 0, 0.47631782, 92.319954, 0, -61.16478)
 
 [node name="Ilyana" parent="." unique_id=2010041 instance=ExtResource("3_wdeua")]
-acceleration = 100.0
-max_speed = 10.0
-base_cast_distance = 8.0
-min_skill_distance_from_wall = 2.0
 
 [node name="SpawnPortal" parent="." unique_id=1931479158 instance=ExtResource("4_aj21a")]
 transform = Transform3D(4, 0, 0, 0, -1.7484554e-07, -3.9999998, 0, 3.9999998, -1.7484554e-07, -0.038784266, 4.368433, 8.042505)
@@ -129,6 +142,7 @@ enabled = false
 
 [node name="NextLevelPortal" parent="." unique_id=786437790 instance=ExtResource("4_aj21a")]
 transform = Transform3D(-1.7484555e-07, 3.9999998, -1.7484554e-07, 0, -1.7484554e-07, -3.9999998, -4, -1.7484554e-07, 7.642741e-15, -102.597855, 4.368433, -68.618)
+material_override = SubResource("ShaderMaterial_vnu0j")
 destination_scene = ExtResource("6_ifk4h")
 
 [node name="Interact" type="Label" parent="." unique_id=133043247]

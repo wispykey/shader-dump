@@ -80,9 +80,6 @@ func _process(delta: float) -> void:
 
 func _physics_process(delta: float) -> void:
 	
-	if GameEvents.in_transition:
-		return
-	
 	var input_dir := Input.get_vector(&"move_left", &"move_right", &"move_forward", &"move_backward")
 	var direction := Vector3(input_dir.x, 0, input_dir.y).normalized()
 	
@@ -182,7 +179,6 @@ func use_skill(skill_index: int):
 
 
 func play_load_in_animation():
-	GameEvents.in_transition = true
 	
 	var tween = create_tween()
 	
@@ -205,7 +201,6 @@ func _on_portal_interacted(destination: PackedScene):
 	play_load_out_animation(destination)
 
 func play_load_out_animation(destination: PackedScene):
-	GameEvents.in_transition = true
 	
 	var tween = create_tween()
 	
