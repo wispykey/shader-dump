@@ -11,6 +11,7 @@
 ambient_light_color = Color(1, 0.92941177, 0.8117647, 1)
 ambient_light_energy = 0.02
 glow_enabled = true
+fog_enabled = true
 fog_light_color = Color(1, 0.92941177, 0.8117647, 1)
 fog_light_energy = 0.02
 fog_density = 0.1
