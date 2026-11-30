@@ -132,7 +132,6 @@ func use_skill(skill_index: int):
 			# Should rotation be random?
 		3:
 			magic_circle.play_cast_finish(Color.BURLYWOOD)
-			
 		4:
 			magic_circle.play_cast_finish(Color.SKY_BLUE)
 		_:
