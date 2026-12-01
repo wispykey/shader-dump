@@ -26,4 +26,4 @@ shader_parameter/cube_half_size = 0.5
 shader_parameter/enable_y_fade = true
 shader_parameter/fade_start = 0.3
 shader_parameter/fade_end = 0.7
-shader_parameter/fade_power = 0.0
+shader_parameter/fade_power = 0.50440645

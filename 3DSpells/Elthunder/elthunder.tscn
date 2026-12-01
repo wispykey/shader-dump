@@ -157,10 +157,10 @@ tracks/7/path = NodePath("LargeBolt:material_override:shader_parameter/color_gra
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(0.2, 0.26666668, 0.36666667, 0.4),
-"transitions": PackedFloat32Array(1, 1, 0, 1),
+"times": PackedFloat32Array(0.2, 0.26666668, 0.3, 0.46666667),
+"transitions": PackedFloat32Array(1, 1, 0.5, 1),
 "update": 0,
-"values": [PackedColorArray(5.912981, 1.5871515, 0, 1, 5.912981, 1.9420913, 0, 1, 10.5787325, 10.5787325, 10.5787325, 1), PackedColorArray(5.912981, 1.5871515, 0, 1, 5.912981, 1.9420913, 0, 1, 10.5787325, 10.5787325, 10.5787325, 1), PackedColorArray(5.912981, 1.5871515, 0, 0.5172074, 5.912981, 1.9420913, 0, 0.5172074, 10.5787325, 10.5787325, 10.5787325, 0.5172074), PackedColorArray(5.912981, 1.5871515, 0, 0, 5.912981, 1.9420913, 0, 0, 10.5787325, 10.5787325, 10.5787325, 0)]
+"values": [PackedColorArray(5.912981, 1.5871515, 0, 1, 5.912981, 1.9420913, 0, 1, 10.5787325, 10.5787325, 10.5787325, 1), PackedColorArray(5.912981, 1.5871515, 0, 1, 5.912981, 1.9420913, 0, 1, 10.5787325, 10.5787325, 10.5787325, 1), PackedColorArray(5.912981, 1.5871515, 0, 0.5172074, 5.912981, 1.9420913, 0, 0.5172074, 10.5787325, 10.5787325, 10.5787325, 0.5172074), PackedColorArray(0, 0, 0, 0, 13.287894, 13.287895, 0, 0, 17.308455, 17.308455, 0, 0)]
 }
 tracks/8/type = "value"
 tracks/8/imported = false
@@ -468,9 +468,8 @@ mesh = SubResource("SphereMesh_fqosr")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=713712165]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.471086, 0)
-visible = false
 omni_range = 20.0
-omni_attenuation = 3.0
+omni_attenuation = 2.82648
 
 [node name="FmodEventEmitter3D" type="FmodEventEmitter3D" parent="." unique_id=12228095]
 event_name = "event:/Elthunder"
