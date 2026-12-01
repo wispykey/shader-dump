@@ -43,3 +43,4 @@ shape = SubResource("BoxShape3D_eys8e")
 event_name = "event:/Portal"
 event_guid = "{f77c3b8a-6380-477d-b766-54d596f29253}"
 autoplay = true
+volume = 0.6

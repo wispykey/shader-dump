@@ -188,7 +188,7 @@ func play_load_in_animation():
 	tween.tween_property(model.material_override, 'shader_parameter/y_cutoff_threshold', 0.0, 2.0)
 
 	tween.tween_callback(_complete_load_in_animation)
-	
+	$HologramIn.play()
 
 	
 	
@@ -210,3 +210,5 @@ func play_load_out_animation(destination: PackedScene):
 	tween.tween_property(model.material_override, 'shader_parameter/y_cutoff_threshold', 3.0, 2.0)
 
 	tween.tween_callback(get_tree().change_scene_to_packed.bind(destination))
+	
+	$HologramOut.play()
