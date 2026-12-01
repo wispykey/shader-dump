@@ -96,6 +96,7 @@
 	<object class="MixerBusEffectChain" id="{35281ba6-e697-4476-be4a-8b0d950a9c9c}">
 		<relationship name="effects">
 			<destination>{6748a98e-63a4-44db-bd73-664ddf58c3f1}</destination>
+			<destination>{81450040-b062-4adc-bd36-23cbcf9a056b}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c393f0ed-4f2a-4d2d-85f8-787588b1f14b}" />
@@ -106,4 +107,12 @@
 	</object>
 	<object class="MixerBusFader" id="{7071b48f-4721-48d1-8d53-ed24fd59cdb6}" />
 	<object class="MixerBusFader" id="{6748a98e-63a4-44db-bd73-664ddf58c3f1}" />
+	<object class="ProxyEffect" id="{81450040-b062-4adc-bd36-23cbcf9a056b}">
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="preset">
+			<destination>{aa36b5f8-f648-44ad-9bd5-cd440a1c89ba}</destination>
+		</relationship>
+	</object>
 </objects>

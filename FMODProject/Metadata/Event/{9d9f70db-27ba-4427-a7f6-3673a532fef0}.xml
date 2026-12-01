@@ -5,7 +5,7 @@
 			<value>Campfire</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{c3ad0806-0182-4e15-9813-0e46b16bc55b}</destination>
@@ -27,6 +27,9 @@
 		</relationship>
 		<relationship name="timeline">
 			<destination>{c4b32b7e-0e7f-4036-8ec3-c24f058f39eb}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{ecbb4bf9-143a-4a80-ba1c-f15b02553674}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{e48c5873-3680-4390-bbb4-b144a758bece}">
@@ -108,9 +111,11 @@
 	<object class="MixerBusEffectChain" id="{20fb3342-0551-4c10-a6f3-6c11816bf779}">
 		<relationship name="effects">
 			<destination>{9ba96fd2-b226-47ea-b473-2bc007d7496e}</destination>
+			<destination>{12163f83-6f71-4641-858e-87817d27f603}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{92b69f52-75bd-4fbb-ac2f-b3b60f10e5b6}" />
 	<object class="MixerBusFader" id="{b4d2082a-77d2-4ef7-a55c-297308ece1aa}" />
 	<object class="MixerBusFader" id="{9ba96fd2-b226-47ea-b473-2bc007d7496e}" />
+	<object class="SpatialiserEffect" id="{12163f83-6f71-4641-858e-87817d27f603}" />
 </objects>

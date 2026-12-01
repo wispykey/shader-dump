@@ -159,14 +159,11 @@ event_guid = "{1e6b92a2-d88c-4e78-9005-2c4fc966980f}"
 autoplay = true
 volume = 0.2
 
-[node name="WallTorch" parent="." unique_id=1549933695 instance=ExtResource("9_rj6ui")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3069377, 4.5, -18.286724)
-
 [node name="WallTorch4" parent="." unique_id=471264736 instance=ExtResource("9_rj6ui")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3069377, 4.5, -47.316177)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3069377, 4.5, -20.244036)
 
 [node name="WallTorch3" parent="." unique_id=1001978049 instance=ExtResource("9_rj6ui")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.80996, 4.5, -25.956339)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.80996, 4.5, -45.919395)
 
 [node name="StandingTorch2" parent="." unique_id=2012330554 instance=ExtResource("9_vnu0j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.173126, 0, 5.8248653)
@@ -199,10 +196,7 @@ theme_override_fonts/font = ExtResource("11_5jx3c")
 text = "[F] TELEPORT"
 
 [node name="WallTorch2" parent="." unique_id=860590182 instance=ExtResource("9_rj6ui")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -25.873928, 4.5, -60.294346)
-
-[node name="WallTorch5" parent="." unique_id=1671261603 instance=ExtResource("9_rj6ui")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -53.54239, 4.5, -75.51325)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -31.967678, 4.5, -60.294346)
 
 [node name="WallTorch6" parent="." unique_id=145220695 instance=ExtResource("9_rj6ui")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.67312, 4.5, -60.294346)

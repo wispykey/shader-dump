@@ -121,10 +121,13 @@
 	</object>
 	<object class="SFXReverbEffect" id="{3cb110ee-2d1a-41af-8aef-5f6b4c4d93ce}">
 		<property name="decayTime">
-			<value>3600</value>
+			<value>3000</value>
 		</property>
 		<property name="wetLevel">
 			<value>-1</value>
+		</property>
+		<property name="dryLevel">
+			<value>-4</value>
 		</property>
 	</object>
 </objects>
