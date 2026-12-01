@@ -71,3 +71,4 @@ transform = Transform3D(-0.4999999, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, -0.4
 event_name = "event:/Elwind"
 event_guid = "{1e08c59a-a96d-40a5-a67e-b820f4191e81}"
 autoplay = true
+volume = 1.03

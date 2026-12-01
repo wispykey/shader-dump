@@ -169,6 +169,9 @@ func use_skill(skill_index: int):
 	
 	# Always faces player at spawn time
 	skill_inst.rotation.y = $SpringArmPivot.rotation.y
+	
+	if skill_index == 1 or skill_index == 2:
+		skill_inst.rotation.y += randf_range(-PI/2, PI/2)
 
 	curr_anim_enum = AnimationNames.RUN_FORWARDS_CASTING
 	$HackyAnimTimer.start()

@@ -818,3 +818,4 @@ omni_attenuation = 2.0
 event_name = "event:/SoulFreeze"
 event_guid = "{363663fa-23e2-4209-9e9b-be78b09c19aa}"
 autoplay = true
+volume = 0.8

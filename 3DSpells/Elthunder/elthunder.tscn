@@ -475,3 +475,4 @@ omni_attenuation = 2.82648
 event_name = "event:/Elthunder"
 event_guid = "{63bf15da-b536-4957-bfd1-0ffa8c6f84d7}"
 autoplay = true
+volume = 0.84
