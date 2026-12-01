@@ -11,7 +11,7 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_js6ts"]
 shader = ExtResource("3_ut61h")
-shader_parameter/sky_color = Color(0.03, 0.05, 0.11, 1)
+shader_parameter/sky_color = Color(0.0026744057, 0.005349234, 0.016049312, 1)
 shader_parameter/star_base_color = Color(0.8, 1, 0.3, 1)
 shader_parameter/star_hue_offset = 0.6
 shader_parameter/star_intensity = 0.08
@@ -1212,52 +1212,6 @@ transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, -0.30357075, 0)
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_r852y")
 
-[node name="Ilyana" parent="." unique_id=2010041 instance=ExtResource("6_f7huc")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.2749233)
-
-[node name="GeneralSkeleton" parent="Ilyana" index="0" unique_id=1854331489]
-bones/0/position = Vector3(0.030046469, 0.6563776, 0.0034548147)
-bones/0/rotation = Quaternion(-0.002512455, -0.04854398, -0.030811317, 0.99834263)
-bones/1/rotation = Quaternion(0.00772335, 0.004127487, 0.018174527, 0.9997965)
-bones/2/rotation = Quaternion(0.020966401, 0.008635652, 0.026618645, 0.99938846)
-bones/3/rotation = Quaternion(0.020966398, 0.00863565, 0.026618637, 0.99938846)
-bones/4/rotation = Quaternion(-0.090594575, 0.001708071, 0.003933907, 0.99587864)
-bones/5/rotation = Quaternion(0.037538514, 0.00997976, -0.045913078, 0.99819005)
-bones/7/rotation = Quaternion(0.5141192, 0.46871805, 0.58042604, -0.42319086)
-bones/8/rotation = Quaternion(0.14264946, 0.80872506, -0.550792, -0.14914133)
-bones/9/rotation = Quaternion(0.05266343, -0.7089621, 0.0520979, 0.7013452)
-bones/10/rotation = Quaternion(0.041371357, 0.57843906, 0.17936647, 0.7946851)
-bones/15/rotation = Quaternion(0.12564185, -0.06855308, -0.09845521, 0.984795)
-bones/16/rotation = Quaternion(0.11183981, 0.0037917285, -0.011103181, 0.993657)
-bones/19/rotation = Quaternion(0.10828191, -0.013559853, -0.058277033, 0.99231803)
-bones/20/rotation = Quaternion(0.17990355, -0.000110881774, 0.0073535307, 0.9836569)
-bones/23/rotation = Quaternion(0.24047965, 0.0012561072, -0.052008238, 0.96925914)
-bones/24/rotation = Quaternion(0.16634932, -0.0017087114, 0.006752642, 0.98604226)
-bones/27/rotation = Quaternion(0.30167806, 0.035453837, -0.06400422, 0.95059824)
-bones/28/rotation = Quaternion(0.2014228, -0.00088198023, 0.03568649, 0.9788537)
-bones/31/rotation = Quaternion(0.5204292, -0.46682698, -0.55526143, -0.4504562)
-bones/32/rotation = Quaternion(-0.13412994, 0.7987617, -0.5417818, 0.2246364)
-bones/33/rotation = Quaternion(0.05862505, 0.71083176, -0.057611607, 0.69854295)
-bones/34/rotation = Quaternion(-0.05852837, -0.4830559, -0.22252965, 0.8448148)
-bones/39/rotation = Quaternion(0.109889366, 0.06486019, 0.062989056, 0.9898232)
-bones/40/rotation = Quaternion(0.03639181, -0.0015900286, 0.005318403, 0.9993222)
-bones/43/rotation = Quaternion(0.11943824, 0.0071299756, 0.05347461, 0.99137497)
-bones/44/rotation = Quaternion(0.09031152, 0.0004289016, -0.0040247752, 0.9959054)
-bones/47/rotation = Quaternion(0.17649391, 0.01118654, 0.03365233, 0.9836627)
-bones/48/rotation = Quaternion(0.08110557, 0.0027997664, -0.0041139796, 0.99669313)
-bones/51/rotation = Quaternion(0.19347079, -0.0071364134, 0.033009164, 0.98052466)
-bones/52/rotation = Quaternion(0.10802082, 0.0073155984, -0.036388252, 0.9934555)
-bones/55/rotation = Quaternion(0.026030336, 0.0955948, 0.99131894, -0.08643461)
-bones/56/rotation = Quaternion(0.005280221, 0.99233615, -0.123436876, -0.0020965678)
-bones/57/rotation = Quaternion(0.08960913, 0.69562083, -0.697836, 0.14528194)
-bones/58/rotation = Quaternion(-0.023268424, 0.9996284, -0.002000523, 0.0140624745)
-bones/60/rotation = Quaternion(-0.064740695, 0.09457088, 0.99183226, -0.055981513)
-bones/61/rotation = Quaternion(-0.0013147284, 0.9608961, -0.27683765, -0.00616647)
-bones/62/rotation = Quaternion(-0.08017183, 0.562356, -0.8208732, -0.059122384)
-
-[node name="MagicCircle" parent="Ilyana" index="5" unique_id=198085887]
-visible = false
-
 [node name="FmodEventEmitter3D" type="FmodEventEmitter3D" parent="." unique_id=387530820]
 event_name = "event:/BGM_Rest"
 event_guid = "{c61ac4b1-24eb-4a90-a657-e7ba7fa6d719}"
@@ -1307,4 +1261,5 @@ material_override = SubResource("ShaderMaterial_4bom1")
 transform = Transform3D(-0.684687, -0.5177349, -0.5129857, 0, 0.7038412, -0.71035737, 0.72883725, -0.48637247, -0.48191094, 19.818954, 10.067081, 4.3120384)
 material_override = SubResource("ShaderMaterial_10wyu")
 
-[editable path="Ilyana"]
+[node name="Ilyana" parent="." unique_id=2010041 instance=ExtResource("6_f7huc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.606846)

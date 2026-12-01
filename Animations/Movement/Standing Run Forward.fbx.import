@@ -41,7 +41,7 @@ _subresources={
 "animations": {
 "mixamo_com": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://standing_run_forward.tres",
+"save_to_file/fallback_path": "res://Animations/standing_run_forward.tres",
 "save_to_file/keep_custom_tracks": true,
 "save_to_file/path": "uid://bp0uwpmu0428u",
 "settings/loop_mode": 1,
