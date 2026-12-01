@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{d148555b-a4ef-47a8-bf27-8820158e989e}">
+		<property name="assetPath">
+			<value>Footsteps/Grass/Footsteps_Grass_3.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.5</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{29184b38-d26d-4833-a250-b5d21c11d602}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{8ae31b01-6493-4f4c-8975-177c204cb632}">
+		<property name="assetPath">
+			<value>Footsteps/Stone/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{29184b38-d26d-4833-a250-b5d21c11d602}</destination>
+		</relationship>
+	</object>
+</objects>

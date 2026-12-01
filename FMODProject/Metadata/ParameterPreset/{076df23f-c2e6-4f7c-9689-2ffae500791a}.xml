@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{076df23f-c2e6-4f7c-9689-2ffae500791a}">
+		<property name="name">
+			<value>Surface</value>
+		</property>
+		<relationship name="folder">
+			<destination>{55ef12e7-7f51-411b-aee2-58ed5fb79a04}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{60d80b19-37c6-4546-87f1-28e126bf9b38}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{60d80b19-37c6-4546-87f1-28e126bf9b38}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Stone</value>
+			<value>Grass</value>
+			<value>Water</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

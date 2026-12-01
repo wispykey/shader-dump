@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{c1e38394-517c-4d52-872f-1e508792811b}">
+		<property name="name">
+			<value>Reverb_Wetness</value>
+		</property>
+		<relationship name="folder">
+			<destination>{55ef12e7-7f51-411b-aee2-58ed5fb79a04}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a7a7a9f9-d47b-4635-be5f-7da8d41aa54e}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a7a7a9f9-d47b-4635-be5f-7da8d41aa54e}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

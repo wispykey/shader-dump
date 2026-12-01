@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EffectPreset" id="{aa36b5f8-f648-44ad-9bd5-cd440a1c89ba}">
+		<property name="name">
+			<value>LeveL_Reverb</value>
+		</property>
+		<relationship name="folder">
+			<destination>{b67005d8-b3b4-4039-9770-774e8db4ec53}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{f1f4d0bc-f363-4ec5-8ef1-2ebc9c2aae61}</destination>
+		</relationship>
+	</object>
+	<object class="SFXReverbEffect" id="{f1f4d0bc-f363-4ec5-8ef1-2ebc9c2aae61}">
+		<property name="wetDryEnabled">
+			<value>true</value>
+		</property>
+		<property name="wetMix">
+			<value>0</value>
+		</property>
+		<relationship name="automators">
+			<destination>{0f6af4e2-93b3-4fd1-8ece-953b673cb249}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{0f6af4e2-93b3-4fd1-8ece-953b673cb249}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>wetMix</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{865a2c94-7388-4973-8ab1-3ecd62daf61c}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{865a2c94-7388-4973-8ab1-3ecd62daf61c}">
+		<relationship name="parameter">
+			<destination>{60d80b19-37c6-4546-87f1-28e126bf9b38}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{5ebe206a-f6ee-4f2a-8f46-c898d8a9b964}</destination>
+			<destination>{99178b16-33e4-499d-81b8-41bf12a91f22}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{5ebe206a-f6ee-4f2a-8f46-c898d8a9b964}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>59.9999962</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{99178b16-33e4-499d-81b8-41bf12a91f22}">
+		<property name="position">
+			<value>1</value>
+		</property>
+		<property name="value">
+			<value>13.9999981</value>
+		</property>
+	</object>
+</objects>
