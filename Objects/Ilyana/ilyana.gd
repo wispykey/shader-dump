@@ -176,6 +176,7 @@ func use_skill(skill_index: int):
 	# Lightning teleport
 	if skill_index == 0:
 		global_position = skill_inst.global_position
+		skill_inst.scale *= 0.6
 
 
 func play_load_in_animation():
