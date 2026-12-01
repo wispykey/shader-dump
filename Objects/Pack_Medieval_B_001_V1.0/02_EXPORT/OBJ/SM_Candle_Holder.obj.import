@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://i3umjukav6k4"
+path="res://.godot/imported/SM_Candle_Holder.obj-8727976db7372cc6ad2ea88817946c50.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Candle_Holder.obj-8727976db7372cc6ad2ea88817946c50.mesh"]
+
+source_file="res://Objects/Pack_Medieval_B_001_V1.0/02_EXPORT/OBJ/SM_Candle_Holder.obj"
+dest_files=["res://.godot/imported/SM_Candle_Holder.obj-8727976db7372cc6ad2ea88817946c50.mesh", "res://.godot/imported/SM_Candle_Holder.obj-8727976db7372cc6ad2ea88817946c50.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

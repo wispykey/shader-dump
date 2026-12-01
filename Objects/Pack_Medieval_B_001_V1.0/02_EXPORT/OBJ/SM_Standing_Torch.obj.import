@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d0qddnwlmux4r"
+path="res://.godot/imported/SM_Standing_Torch.obj-be34d3242608abfeea0622cee5177aa0.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Standing_Torch.obj-be34d3242608abfeea0622cee5177aa0.mesh"]
+
+source_file="res://Objects/Pack_Medieval_B_001_V1.0/02_EXPORT/OBJ/SM_Standing_Torch.obj"
+dest_files=["res://.godot/imported/SM_Standing_Torch.obj-be34d3242608abfeea0622cee5177aa0.mesh", "res://.godot/imported/SM_Standing_Torch.obj-be34d3242608abfeea0622cee5177aa0.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

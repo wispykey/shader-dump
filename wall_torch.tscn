@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cdkk2tbivfw1k"]
+
+[ext_resource type="PackedScene" uid="uid://cki3qt18dg0sx" path="res://3DSpells/LeLu/Fire/fire.tscn" id="1_u6n6p"]
+[ext_resource type="ArrayMesh" uid="uid://dvcb2nnjnd7lb" path="res://Objects/Pack_Medieval_B_001_V1.0/02_EXPORT/OBJ/SM_Wall_Torch.obj" id="2_otne2"]
+
+[node name="WallTorch" type="Node3D" unique_id=1549933695]
+
+[node name="FireLeLu" parent="." unique_id=361957385 instance=ExtResource("1_u6n6p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94611996, 0.2810812, -0.007144928)
+
+[node name="SmWallTorch" type="MeshInstance3D" parent="." unique_id=1018533480]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+mesh = ExtResource("2_otne2")

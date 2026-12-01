@@ -48,8 +48,8 @@ angle_min = -179.99998
 angle_max = 180.00002
 direction = Vector3(0, 1, 0)
 spread = 15.0
-initial_velocity_min = 1.0
-initial_velocity_max = 2.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
 radial_velocity_min = -2.2351742e-05
 radial_velocity_max = 0.49997765
 gravity = Vector3(0, 1, 0)
@@ -133,7 +133,7 @@ environment = SubResource("Environment_ufe0f")
 
 [node name="Flame" type="GPUParticles3D" parent="FireVFX" unique_id=1326638798]
 material_override = SubResource("StandardMaterial3D_y1gf6")
-amount = 50
+amount = 20
 lifetime = 1.2
 process_material = SubResource("ParticleProcessMaterial_2pqqt")
 draw_pass_1 = SubResource("QuadMesh_5ltu8")
@@ -146,9 +146,11 @@ draw_pass_1 = SubResource("QuadMesh_qrrq7")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=524780996]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9500234, 0)
-light_color = Color(0.5507801, 0.33999196, 0.16082564, 1)
-light_energy = 0.45
+light_color = Color(0.8914738, 0.6191678, 0.39764088, 1)
+light_energy = 6.585
 light_indirect_energy = 1.185
+light_specular = 0.0
+omni_range = 10.760841
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1479688020]
 libraries/ = SubResource("AnimationLibrary_yorb7")

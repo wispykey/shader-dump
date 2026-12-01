@@ -31,6 +31,10 @@ GameEvents="*uid://b7ku4lcomxpoj"
 
 enabled=PackedStringArray("res://addons/fmod/plugin.cfg")
 
+[filesystem]
+
+import/blender/enabled=false
+
 [input]
 
 ui_left={
